@@ -1,0 +1,100 @@
+c01
+====
+
+Images are common in our lives. They come as simple photographs or as the result of
+various medical, technical, or scientific experiments and are often very easy to interpret for our visual capabilities as humans. It was therefore a real revolution when
+Lauterbur and Mansfield invented the use of the magnetic resonance phenomenon
+to generate images of the human body probably in the same way as X-ray. It enabled
+in-vivo images of soft tissues and even better it was not based on ionizing radiation,
+like Computed Axial Tomography (CT) or Positron Emission Tomography (PET),
+but on magnetic fields and thus harmless and applicable in healthy subjects. Related
+to the subject of this book, this stipulated a lot of neuroscientific research on
+structure and function of the human brain.
+
+Often statistical models and methods are needed for the understanding of
+the information that is contained in the images. This has become even more
+important as neuroimaging evolved from providing images in two dimensions to
+three-dimensional volumes or time series of volumes or even data in five- or six-
+dimensional spaces. Then visual inspection becomes difficult if not impossible,
+and the information has to be aggregated by appropriate methods. In the following
+chapters, we will demonstrate how such an analysis can be performed for the three
+MRI imaging modalities that we work with.
+
+Specifically, in Chap. 2, we give a very short introduction into the physics of
+Magnetic Resonance Imaging (MRI). This includes the description of the image
+formation process and explains how the excitation of nuclear spins by radio
+frequency waves leads to a spatial signal that we know as images. It also introduces
+the four specific MR imaging modalities that we cover in the Chaps. 4, 5, 6, and 7.
+The chapter might be dropped, if the reader is only interested in the data analysis
+once the MR images have been reconstructed.
+
+Chapter 3 is dedicated to the handling of MRI data. It describes different
+data formats and how these can be accessed from an R session. As there are
+many different packages and solutions, we only detail a selection of packages and
+functions, which we generally rely on and find useful. This chapter also introduces
+the standardized BIDS format.
+
+Chapter 4 describes the analysis of functional Magnetic Resonance Imaging
+(fMRI) data. Thereby, we focus on a single-subject analysis with the full pipeline
+of data preprocessing, the General Linear Model, and inference with correction
+for the multiplicity of the statistical tests. Part of the chapter elaborates on the
+use of structural adaptive smoothing procedure in fMRI, which we specifically
+developed. We also include alternative fMRI analysis methods, i.e., others then
+the mass-univariate approach. The chapter concludes with a section on functional
+connectivity.
+
+The second MR imaging modality is diffusion-weighted MRI in Chap. 5. Diffusion MRI is prone to noise, with low signal-to-noise ratio (SNR) in case of high
+resolution and large diffusion gradients. There, we discuss properties of minimally
+processed data, the necessary pre-processing steps in dMRI and the effects of low
+SNR in modeling. We, in detail, describe a number of diffusion models ranging from
+the Diffusion Tensor model to tensor mixtures and to the Orientation Distribution
+Function. We outline structural adaptive smoothing methods that are able to reduce
+the noise without blurring fine structures. Based on the specific diffusion models, we
+describe fiber tracking methods and introduce the concept of structural connectivity.
+
+DMRI is part of quantitative MRI as it infers on physical quantities, here the
+direction-dependent diffusion constant. Specific sequences allow for the direct estimation of the relaxation times of the spin excitation process and other quantitative
+parameters. In Chap. 6, we therefore discuss a relatively new sequence called Multi-
+Parameter Mapping. We describe the estimation model, required bias correction
+methods, and a structural adaptive smoothing method for this kind of data, which
+allows for noise reduction especially at high spatial resolutions. Chapter 7 focuses
+on the analysis of data from inversion recovery magnetic resonance imaging
+(IR-MRI). Using a series of acquisitions for different inversion times, it can be
+used to infer on quantitative parameters like the relaxation time T1 but also on
+microstructural tissue properties like its porosity.
+
+One connecting element of Chaps. 4, 5, 6, and 7 is the structural adaptive
+smoothing methods based on the Propagation-Separation approach (Polzehl and
+Spokoiny 2006) that come in different flavors depending on the specific modality.
+We therefore review its developments in Appendix A and discuss its relation to
+general nonparametric smoothing methods.
+
+Appendix B gives an overview over R packages that are related to neuroimaging
+and describes data sources. Finally, Appendix C summarizes data, packages, and
+hardware requirements for the examples given in this book. Using these (almost),
+all results and figures in this book can be reproduced.
+
+This book focuses on neuroimaging analysis with R, i.e., the combination of
+the analysis, mainly statistical, of neuroimaging data, with its implementation in a
+specific programming language. Such an approach naturally remains incomplete.
+However, we can recommend a number of excellent textbooks for further reading
+and more details. For example, regarding R we like to refer to the excellent book
+(Wickham 2019).
+
+The physics of Magnetic Resonance Imaging (MRI) is explained in Callaghan
+(1991). For readers without a strong background in physics, the first chapters in
+Huettel et al. (2014) provide an accessible explanation both as an overview and
+a more in-depth elaboration. A comprehensive introduction into the analysis of
+Magnetic Resonance Imaging data is provided in Jenkinson and Chappell (2017).
+Functional Magnetic Resonance Imaging (fMRI) and its analysis is the actual
+topic of Huettel et al. (2014). Some books on fMRI especially from a statistical
+perspective are Friston et al. (2007), Lazar (2008), or Poldrack et al. (2011). The
+recent and very comprehensive collection in Ombao et al. (2016) provides not only
+a state-of-the art review of data analysis in fMRI, but also for Diffusion Magnetic
+Resonance Imaging (dMRI), which is the second important MRI modality, which
+we cover in this book. For an introduction into dMRI, we refer to Johansen-Berg and
+Behrens (2013) or Jones (2010). Last but not least as a specific recommendation for
+those readers interested in brain connectivity, we mention Sporns (2011). For high-resolution connectomic fingerprinting, we refer to Mansour L. et al. 
+(2021).
+
+
