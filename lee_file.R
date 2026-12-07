@@ -22,45 +22,28 @@ lee_file <- function(n = 0){
   imagen <- readJPEG(file)
 }
 
-img1 = lee_file(9)
-img1 = img1[,,1]
+SacaDistancia <- function(i=0, j=0){
+  img1 = lee_file(i)
+  img1 = img1[,,1]
 
-img2 = lee_file(10)
-img2 = img2[,,1]
+  img2 = lee_file(j)
+  img2 = img2[,,1]
 
-img = abs(img2 - img1)
+  img = abs(img2 - img1)
+  print(dim(img))
+  dis = img
+  ss = dim(dis)
+  dim(dis) = c(ss[1]*ss[2],1)
+  ret = dis
+}
 
-grafica_img(img)
-grafica_img(img1)
-grafica_img(img2)
+dd = SacaDistancia(2, 3)
+x2 = length(dd)
 
-ss = dim(img)
+print(x2)
 
-dis = img
+plot(dd, main=paste('img-', 1))
 
-dim(dis) = c(ss[1]*ss[2],1)
-
-x2 = length(dis)
-
-plot(dis)
 points(c(0,x2), c(.25, .25), type='l')
 
-imgT = img1[img > .25]
 
-print(dim(imgT))
-
-grafica_img(imgT)
-
-if (1 == 0){
-
-print(dim(img))
-
-#img = img[,,1]
-
-ma = max(img)
-print(ma)
-
-ma = round(ma*100)
-
-image(img, col = grey((0:ma) / ma))
-}
