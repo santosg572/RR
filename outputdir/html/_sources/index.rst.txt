@@ -16,4 +16,5 @@ documentation for details.
    :caption: Contents:
 
    dir_dic0826.rst
+   kruskal01.rst 
 

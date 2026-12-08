@@ -1,4 +1,14 @@
-file = "kruskal01"
+
+import sys
+
+# sys.argv[0] es el nombre del script
+if len(sys.argv) < 2:
+    print("Uso: python script.py <file>")
+    sys.exit(1)
+
+file = sys.argv[1]
+
+#file = "kruskal01"
 
 fil = open(file+'.txt', 'r')
 
