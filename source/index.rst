@@ -20,4 +20,6 @@ documentation for details.
    crea_movie_01.rst
    help/stats.rst 
    help/tidyverse.rst
+   help/ggplot2.rst
+   help/geom_point.rst
 

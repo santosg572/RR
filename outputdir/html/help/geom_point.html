@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="sp" data-content_root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>geom_point package:ggplot2 R Documentation &#8212; документација rr 01</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="../_static/alabaster.css?v=12dfc556" />
+    <script src="../_static/documentation_options.js?v=cb95fe6c"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <link rel="index" title="Индекс" href="../genindex.html" />
+    <link rel="search" title="Претрага" href="../search.html" />
+    <link rel="prev" title="Información sobre el paquete ‘ggplot2’" href="ggplot2.html" />
+   
+  <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="geom-point-package-ggplot2-r-documentation">
+<h1>geom_point               package:ggplot2               R Documentation<a class="headerlink" href="#geom-point-package-ggplot2-r-documentation" title="Link to this heading">¶</a></h1>
+<p>_P_o_i_n_t_s</p>
+<p>_D_e_s_c_r_i_p_t_i_o_n:</p>
+<blockquote>
+<div><p>The point geom is used to create scatterplots. The scatterplot is
+most useful for displaying the relationship between two continuous
+variables. It can be used to compare one continuous and one
+categorical variable, or two categorical variables, but a
+variation like ‘geom_jitter()’, ‘geom_count()’, or ‘geom_bin_2d()’
+is usually more appropriate. A _bubblechart_ is a scatterplot with
+a third variable mapped to the size of points.</p>
+</div></blockquote>
+<p>_U_s_a_g_e:</p>
+<blockquote>
+<div><dl class="simple">
+<dt>geom_point(</dt><dd><p>mapping = NULL,
+data = NULL,
+stat = &quot;identity&quot;,
+position = &quot;identity&quot;,
+...,
+na.rm = FALSE,
+show.legend = NA,
+inherit.aes = TRUE</p>
+</dd>
+</dl>
+<p>)</p>
+</div></blockquote>
+<p>_A_r_g_u_m_e_n_t_s:</p>
+<blockquote>
+<div><dl>
+<dt>mapping: Set of aesthetic mappings created by ‘aes()’. If specified</dt><dd><blockquote>
+<div><p>and ‘inherit.aes = TRUE’ (the default), it is combined with
+the default mapping at the top level of the plot. You must
+supply ‘mapping’ if there is no plot mapping.</p>
+</div></blockquote>
+<dl>
+<dt>data: The data to be displayed in this layer. There are three</dt><dd><p>options:</p>
+<p>If ‘NULL’, the default, the data is inherited from the plot
+data as specified in the call to ‘ggplot()’.</p>
+<p>A ‘data.frame’, or other object, will override the plot data.
+All objects will be fortified to produce a data frame. See
+‘fortify()’ for which variables will be created.</p>
+<p>A ‘function’ will be called with a single argument, the plot
+data. The return value must be a ‘data.frame’, and will be
+used as the layer data. A ‘function’ can be created from a
+‘formula’ (e.g. ‘~ head(.x, 10)’).</p>
+</dd>
+<dt>stat: The statistical transformation to use on the data for this</dt><dd><p>layer. When using a geom_*() function to construct a layer,
+the ‘stat’ argument can be used to override the default
+coupling between geoms and stats. The ‘stat’ argument accepts
+the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>A ‘Stat’ ggproto subclass, for example ‘StatCount’.</p></li>
+<li><p>A string naming the stat. To give the stat as a string,
+strip the function name of the ‘<a href="#id1"><span class="problematic" id="id2">stat_</span></a>’ prefix. For
+example, to use ‘stat_count()’, give the stat as
+‘&quot;count&quot;’.</p></li>
+<li><p>For more information and other ways to specify the stat,
+see the layer stat documentation.</p></li>
+</ul>
+</div></blockquote>
+</dd>
+</dl>
+</dd>
+</dl>
+</div></blockquote>
+<dl>
+<dt>position: A position adjustment to use on the data for this layer. This</dt><dd><blockquote>
+<div><blockquote>
+<div><p>can be used in various ways, including to prevent
+overplotting and improving the display. The ‘position’
+argument accepts the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>The result of calling a position function, such as
+‘position_jitter()’. This method allows for passing extra
+arguments to the position.</p></li>
+<li><p>A string naming the position adjustment. To give the
+position as a string, strip the function name of the
+‘<a href="#id3"><span class="problematic" id="id4">position_</span></a>’ prefix. For example, to use
+‘position_jitter()’, give the position as ‘&quot;jitter&quot;’.</p></li>
+<li><p>For more information and other ways to specify the
+position, see the layer position documentation.</p></li>
+</ul>
+</div></blockquote>
+</div></blockquote>
+<dl>
+<dt>...: Other arguments passed on to ‘layer()’'s ‘params’ argument.</dt><dd><p>These arguments broadly fall into one of 4 categories below.
+Notably, further arguments to the ‘position’ argument, or
+aesthetics that are required can _not_ be passed through
+‘...’. Unknown arguments that are not part of the 4
+categories below are ignored.</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Static aesthetics that are not mapped to a scale, but are
+at a fixed value and apply to the layer as a whole. For
+example, ‘colour = &quot;red&quot;’ or ‘linewidth = 3’. The geom's
+documentation has an <em>Aesthetics</em> section that lists the
+available options. The 'required' aesthetics cannot be
+passed on to the ‘params’. Please note that while passing
+unmapped aesthetics as vectors is technically possible,
+the order and required length is not guaranteed to be
+parallel to the input data.</p></li>
+<li><p>When constructing a layer using a stat_*() function, the
+‘...’ argument can be used to pass on parameters to the
+‘geom’ part of the layer. An example of this is
+‘stat_density(geom = &quot;area&quot;, outline.type = &quot;both&quot;)’. The
+geom's documentation lists which parameters it can
+accept.</p></li>
+<li><p>Inversely, when constructing a layer using a geom_*()
+function, the ‘...’ argument can be used to pass on
+parameters to the ‘stat’ part of the layer. An example of
+this is ‘geom_area(stat = &quot;density&quot;, adjust = 0.5)’. The
+stat's documentation lists which parameters it can
+accept.</p></li>
+<li><p>The ‘key_glyph’ argument of ‘layer()’ may also be passed
+on through ‘...’. This can be one of the functions
+described as key glyphs, to change the display of the
+layer in the legend.</p></li>
+</ul>
+</div></blockquote>
+</dd>
+</dl>
+</div></blockquote>
+<dl class="simple">
+<dt>na.rm: If ‘FALSE’, the default, missing values are removed with a</dt><dd><p>warning. If ‘TRUE’, missing values are silently removed.</p>
+</dd>
+</dl>
+</dd>
+<dt>show.legend: logical. Should this layer be included in the legends?</dt><dd><p>‘NA’, the default, includes if any aesthetics are mapped.
+‘FALSE’ never includes, and ‘TRUE’ always includes. It can
+also be a named logical vector to finely select the
+aesthetics to display. To include legend keys for all levels,
+even when no data exists, use ‘TRUE’.  If ‘NA’, all levels
+are shown in legend, but unobserved levels are omitted.</p>
+</dd>
+<dt>inherit.aes: If ‘FALSE’, overrides the default aesthetics, rather than</dt><dd><p>combining with them. This is most useful for helper functions
+that define both data and aesthetics and shouldn't inherit
+behaviour from the default plot specification, e.g.
+‘annotation_borders()’.</p>
+</dd>
+</dl>
+<p>_O_v_e_r_p_l_o_t_t_i_n_g:</p>
+<blockquote>
+<div><p>The biggest potential problem with a scatterplot is overplotting:
+whenever you have more than a few points, points may be plotted on
+top of one another. This can severely distort the visual
+appearance of the plot. There is no one solution to this problem,
+but there are some techniques that can help. You can add
+additional information with ‘geom_smooth()’, ‘geom_quantile()’ or
+‘geom_density_2d()’. If you have few unique ‘x’ values,
+‘geom_boxplot()’ may also be useful.</p>
+<p>Alternatively, you can summarise the number of points at each
+location and display that in some way, using ‘geom_count()’,
+‘geom_hex()’, or ‘geom_density2d()’.</p>
+<p>Another technique is to make the points transparent (e.g.
+‘geom_point(alpha = 0.05)’) or very small (e.g. ‘geom_point(shape
+= &quot;.&quot;)’).</p>
+</div></blockquote>
+<p>_A_e_s_t_h_e_t_i_c_s:</p>
+<blockquote>
+<div><p>‘geom_point()’ understands the following aesthetics. Required
+aesthetics are displayed in bold and defaults are displayed for
+optional aesthetics:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><em>‘x’</em></p></li>
+<li><p><em>‘y’</em></p></li>
+<li><p>‘alpha’   → ‘NA’</p></li>
+<li><p>‘colour’  → via ‘theme()’</p></li>
+<li><p>‘fill’    → via ‘theme()’</p></li>
+<li><p>‘group’   → inferred</p></li>
+<li><p>‘shape’   → via ‘theme()’</p></li>
+<li><p>‘size’    → via ‘theme()’</p></li>
+<li><p>‘stroke’  → via ‘theme()’</p></li>
+</ul>
+</div></blockquote>
+<p>The ‘fill’ aesthetic only applies to shapes 21-25.</p>
+<p>Learn more about setting these aesthetics in
+‘vignette(&quot;ggplot2-specs&quot;)’.</p>
+</div></blockquote>
+<p>_E_x_a_m_p_l_e_s:</p>
+<blockquote>
+<div><p>p &lt;- ggplot(mtcars, aes(wt, mpg))
+p + geom_point()</p>
+<p># Add aesthetic mappings
+p + geom_point(aes(colour = factor(cyl)))
+p + geom_point(aes(shape = factor(cyl)))
+# A &quot;bubblechart&quot;:
+p + geom_point(aes(size = qsec))</p>
+<p># Set aesthetics to fixed value
+ggplot(mtcars, aes(wt, mpg)) + geom_point(colour = &quot;red&quot;, size = 3)</p>
+<p># Varying alpha is useful for large datasets
+d &lt;- ggplot(diamonds, aes(carat, price))
+d + geom_point(alpha = 1/10)
+d + geom_point(alpha = 1/20)
+d + geom_point(alpha = 1/100)</p>
+<p># For shapes that have a border (like 21), you can colour the inside and
+# outside separately. Use the stroke aesthetic to modify the width of the
+# border
+ggplot(mtcars, aes(wt, mpg)) +</p>
+<blockquote>
+<div><p>geom_point(shape = 21, colour = &quot;black&quot;, fill = &quot;white&quot;, size = 5, stroke = 5)</p>
+</div></blockquote>
+<p># The default shape in legends is not filled, but you can override the shape
+# in the guide to reflect the fill in the legend
+ggplot(mtcars, aes(wt, mpg, fill = factor(carb), shape = factor(cyl))) +</p>
+<blockquote>
+<div><p>geom_point(size = 5, stroke = 1) +
+scale_shape_manual(values = 21:25) +
+scale_fill_ordinal(guide = guide_legend(override.aes = list(shape = 21)))</p>
+</div></blockquote>
+<p># You can create interesting shapes by layering multiple points of
+# different sizes
+p &lt;- ggplot(mtcars, aes(mpg, wt, shape = factor(cyl)))
+p +</p>
+<blockquote>
+<div><p>geom_point(aes(colour = factor(cyl)), size = 4) +
+geom_point(colour = &quot;grey90&quot;, size = 1.5)</p>
+</div></blockquote>
+<dl class="simple">
+<dt>p +</dt><dd><p>geom_point(colour = &quot;black&quot;, size = 4.5) +
+geom_point(colour = &quot;pink&quot;, size = 4) +
+geom_point(aes(shape = factor(cyl)))</p>
+</dd>
+</dl>
+<p># geom_point warns when missing values have been dropped from the data set
+# and not plotted, you can turn this off by setting na.rm = TRUE
+set.seed(1)
+mtcars2 &lt;- transform(mtcars, mpg = ifelse(runif(32) &lt; 0.2, NA, mpg))
+ggplot(mtcars2, aes(wt, mpg)) +</p>
+<blockquote>
+<div><p>geom_point()</p>
+</div></blockquote>
+<dl class="simple">
+<dt>ggplot(mtcars2, aes(wt, mpg)) +</dt><dd><p>geom_point(na.rm = TRUE)</p>
+</dd>
+</dl>
+</div></blockquote>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="../index.html">rr</a></h1>
+
+
+
+
+
+
+
+
+<h3>Навигација</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../dir_dic0826.html">dir_dic0826.rst</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../kruskal01.html">kruskal01.rst</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../crea_movie_01.html">crea_movie_01.rst</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stats.html">Información sobre el paquete ‘tidyverse’</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tidyverse.html">Información sobre el paquete ‘tidyverse’</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ggplot2.html">Información sobre el paquete ‘ggplot2’</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">geom_point               package:ggplot2               R Documentation</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="../index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="ggplot2.html" title="претходна глава">Información sobre el paquete ‘ggplot2’</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Брза претрага</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Тражи" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;2026, Leopoldo.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 7.4.7</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 0.7.16</a>
+      
+      |
+      <a href="../_sources/help/geom_point.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

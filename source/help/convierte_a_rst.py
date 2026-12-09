@@ -1,4 +1,6 @@
-file = "tidyverse"
+import sys
+
+file = sys.argv[1]
 
 fil = open(file+'.txt', 'r')
 
