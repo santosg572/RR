@@ -4,5 +4,5 @@
 
 library("ggplot2")
 
-help(geom_point)
+help(geom_boxplot)
 
