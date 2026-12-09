@@ -18,4 +18,6 @@ documentation for details.
    dir_dic0826.rst
    kruskal01.rst 
    crea_movie_01.rst
+   help/stats.rst 
+   help/tidyverse.rst
 
