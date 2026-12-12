@@ -1,4 +1,4 @@
 #!/bin/bash
 
-Rscript $1
+Rscript $1 $2 $3
 

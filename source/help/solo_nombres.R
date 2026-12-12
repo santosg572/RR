@@ -1,0 +1,2 @@
+names(installed.packages()[, "Package"])
+
